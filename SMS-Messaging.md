@@ -1,0 +1,1 @@
+Using this package, User can send SMS using allowed configurations from their account on SMS.to
