@@ -18,7 +18,7 @@ $auth = new Credential(new Credentials\ApiKeyCredential($apiKey));
 $credentials = $auth->verify();
 ```
 
-## Using OAuth Credential
+### Using OAuth Credential
 ```php
 <?php
 
