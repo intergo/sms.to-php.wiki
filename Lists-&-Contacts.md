@@ -1,0 +1,1 @@
+Manage your sms.to contacts and lists via this package
