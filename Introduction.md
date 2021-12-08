@@ -1,0 +1,1 @@
+This SDK provides interface for SMS.to REST API Endpoints for public use. Refer [this documentation](https://docs.sms.to/api/) regarding endpoints.
