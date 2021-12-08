@@ -1,0 +1,1 @@
+Create shortlinks on sms.to and view reports for each shortlink
