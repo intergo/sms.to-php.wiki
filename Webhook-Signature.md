@@ -6,7 +6,7 @@ Webhook secret is retrieved from your account. Keep in mind that for every new e
 
 Below we will show how to verify a Signature (the code is written in PHP)
 
-`
+```
 $secret = "adsfjasdt4958sfj";
 
 $payload = '{
@@ -44,4 +44,5 @@ if($isSignatureValid){
     echo "Signature is valid".PHP_EOL;
 }else{
     echo "Signature is not valid".PHP_EOL;
-}`
+}
+```
