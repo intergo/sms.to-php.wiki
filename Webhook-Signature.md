@@ -7,20 +7,22 @@ Webhook secret is retrieved from your account. Keep in mind that for every new e
 Below we will show how to verify a Signature (the code is written in PHP)
 
 ```
-$secret = "adsfjasdt4958sfj";
+$secret = "8dcb7573-c662-488d-abfd-87aeace751b7";
 
-$payload = '{
-"trackingId": "185c9d63-dae2-4614-b0f4-48453e870dcf",
-"messageId": "e7745289-7236-497f-acf2-f9cfd6a86f16",
-"phone": "+35799123456",
-"status": "SENT",
-"parts": 1,
-"price": 0.01,
-}';
+$payload = [
+"trackingId" => "185c9d63-dae2-4614-b0f4-48453e870dcf",
+"messageId" => "e7745289-7236-497f-acf2-f9cfd6a86f16",
+"phone" => "+35799123456",
+"message" => "this is a long text this is a long text this is a long text this is a long text this is a long text this is a long text this is a long text this is a long text this is a long text this is a long text this is a long text this is a long text this is a long text this is a long text this is a long text this is a long text this is a long text this is a long text this is a long text this is a long text this is a long text this is a long text this is a long text this is a long text this is a long text this is a long text this is a long text this is a long text this is a long text this is a long text this is a long text this is a long text this is a long text this is a long text this is a long text this is a long text this is a long text this is a long text this is a long text this is a long text this is a long text this is a long text ",
+"status" => "SENT",
+"parts" => 1,
+"price" => 0.01,
+];
+
+$encoded_payload = json_encode($payload);
 
 $timestamp = 1651054297;
-
-$signedPayload = "{$payload}.{$timestamp}";
+$signedPayload = "{$encoded_payload}.{$timestamp}";
 
 echo "Secret = $secret".PHP_EOL;
 echo "Payload = $payload".PHP_EOL;
@@ -38,7 +40,7 @@ $header = "t=$timestamp,s=$signature";
 echo "Header = $header".PHP_EOL;
 echo "----------------------".PHP_EOL;
 
-$isSignatureValid = \Intergo\SmsTo\Module\Webhook\Signature::verifySignature($payload,$header,$secret);
+$isSignatureValid = \Intergo\SmsTo\Module\Webhook\Signature::verifySignature($encoded_payload,$header,$secret);
 
 if($isSignatureValid){
     echo "Signature is valid".PHP_EOL;
