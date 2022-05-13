@@ -13,7 +13,6 @@ $payload = [
 "trackingId" => "185c9d63-dae2-4614-b0f4-48453e870dcf",
 "messageId" => "e7745289-7236-497f-acf2-f9cfd6a86f16",
 "phone" => "+35799123456",
-"message" => "this is a long text this is a long text this is a long text this is a long text this is a long text this is a long text this is a long text this is a long text this is a long text this is a long text this is a long text this is a long text this is a long text this is a long text this is a long text this is a long text this is a long text this is a long text this is a long text this is a long text this is a long text this is a long text this is a long text this is a long text this is a long text this is a long text this is a long text this is a long text this is a long text this is a long text this is a long text this is a long text this is a long text this is a long text this is a long text this is a long text this is a long text this is a long text this is a long text this is a long text this is a long text this is a long text ",
 "status" => "SENT",
 "parts" => 1,
 "price" => 0.01,
