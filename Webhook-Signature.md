@@ -19,6 +19,8 @@ $payload = [
 "price" => 0.01,
 ];
 
+
+//make sure to json encode the post params received from the callback
 $encoded_payload = json_encode($payload);
 
 $timestamp = 1651054297;
