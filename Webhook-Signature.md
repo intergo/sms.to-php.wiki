@@ -26,7 +26,7 @@ $timestamp = 1651054297;
 $signedPayload = "{$encoded_payload}.{$timestamp}";
 
 echo "Secret = $secret".PHP_EOL;
-echo "Payload = $payload".PHP_EOL;
+echo "Payload = $encoded_payload".PHP_EOL;
 echo "Signed Payload = $signedPayload".PHP_EOL;
 
 echo "Generating Signature..".PHP_EOL;
