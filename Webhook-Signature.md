@@ -1,6 +1,6 @@
 SMSto offers the ability to sign any webhook events it sends to your endpoints by including a signature in each event through the X-SMSto-Signature header.
 
-This allows you to verify that the events were sent by SMSto, not by a third party. You can verify signatures either using our official class \Intergo\SmsTo\Module\Webhook\Signature, or manually using your own solution.
+This allows you to verify that the events were sent by SMSto, not by a third party. You can verify signatures either using our official class \Intergo\SmsTo\Module\Webhook\Signature, or manually convert our solution to your own programming language until we create a package for it.
 
 Webhook secret is retrieved from your account. Keep in mind that for every new endpoint provided a new webhook secret is generated.
 
