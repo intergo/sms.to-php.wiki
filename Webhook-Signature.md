@@ -14,8 +14,8 @@ $payload = [
 "messageId" => "e7745289-7236-497f-acf2-f9cfd6a86f16",
 "phone" => "+35799123456",
 "status" => "SENT",
-"parts" => 1,
-"price" => 0.01,
+"parts" => "1",
+"price" => "0.01",
 ];
 
 
