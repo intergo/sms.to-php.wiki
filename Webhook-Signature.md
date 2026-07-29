@@ -4,6 +4,8 @@ This allows you to verify that the events were sent by SMSto, not by a third par
 
 Webhook secret is retrieved from your account. Keep in mind that for every new endpoint provided a new webhook secret is generated.
 
+Note: All values in the payload must be enclosed in double quotes ("), even if they appear to be numeric (for example, parts and price).
+
 Below we will show how to verify a Signature (the code is written in PHP)
 
 ```
